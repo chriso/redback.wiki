@@ -1,1 +1,3 @@
-Welcome to the redback wiki!
+For now, see the [README](https://github.com/chriso/redback) and [annotated source](http://redbackjs.com/api.html) for documentation.
+
+Follow [redbackjs.com](http://redbackjs.com/) or [@chris6F](twitter.com/chris6F) for updates.
